@@ -21,3 +21,6 @@ Como parte de la práctica, se realizó la adaptación responsive de la página 
 <img width="1917" height="1020" alt="Screenshot 2026-12-08 223517" src="https://github.com/user-attachments/assets/5f388077-ea12-4f56-874b-3612aade8e16" />
 
 
+
+
+
