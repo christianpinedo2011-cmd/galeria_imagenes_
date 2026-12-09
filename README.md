@@ -1,4 +1,4 @@
-<img width="1917" height="1020" alt="Screenshot 2026-12-08 223517" src="https://github.com/user-attachments/assets/1a18af0c-3f97-458c-b567-735d2388b41c" />## Descripción
+## Descripción
 Este proyecto consiste en una página web denominada "Galería de Imágenes", diseñada para mostrar una colección de imágenes relacionadas con galaxias, nebulosas y el espacio exterior.
 
 Como parte de la práctica, se realizó la adaptación responsive de la página para diferentes tamaños de pantalla, optimizando la visualización tanto en dispositivos móviles como en tabletas. Para ello se reorganizó la distribución de las imágenes, manteniendo la identidad visual original, los colores, el encabezado y los estilos del sitio.
